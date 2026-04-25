@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Deep forest dark palette (ported from src/index.css HSL tokens) -->
+    <color name="background">#0B1410</color>
+    <color name="background_top">#0E1A13</color>
+    <color name="foreground">#F3F7F5</color>
+
+    <color name="card">#111D17</color>
+    <color name="card_top">#13241B</color>
+    <color name="card_bottom">#0E1A13</color>
+
+    <color name="primary">#1FE099</color>
+    <color name="primary_glow">#3DF5B1</color>
+    <color name="primary_gradient_end">#17CF54</color>
+    <color name="primary_foreground">#0C1D14</color>
+
+    <color name="secondary">#1D2B24</color>
+    <color name="muted">#1E2924</color>
+    <color name="muted_foreground">#9DAFA9</color>
+
+    <color name="destructive">#E23636</color>
+    <color name="warning">#FAAF2E</color>
+    <color name="border">#213129</color>
+    <color name="border_strong">#2C4237</color>
+
+    <color name="scrim_80">#CC0B1410</color>
+    <color name="overlay_glow">#221FE099</color>
+</resources>

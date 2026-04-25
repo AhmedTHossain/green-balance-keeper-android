@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/recovery_title"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:textColor="@color/foreground"
+            android:textSize="22sp"
+            android:letterSpacing="-0.02" />
+
+        <!-- 1. Honest mirror -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/recovery_mirror_heading"
+            android:fontFamily="@font/inter_medium"
+            android:textColor="@color/foreground"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/rp_mirror_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/muted_foreground"
+            android:fontFamily="@font/inter_regular"
+            android:textSize="14sp"
+            android:lineSpacingExtra="2dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal"
+            android:baselineAligned="false">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:orientation="vertical"
+                android:background="@drawable/bg_recovery_badge"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/recovery_overspent"
+                    android:textAppearance="@style/TextAppearance.GM.Label" />
+                <TextView
+                    android:id="@+id/rp_overspent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/space_grotesk_bold"
+                    android:textColor="@color/warning"
+                    android:textSize="20sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:orientation="vertical"
+                android:background="@drawable/bg_recovery_badge"
+                android:padding="12dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/recovery_projected"
+                    android:textAppearance="@style/TextAppearance.GM.Label" />
+                <TextView
+                    android:id="@+id/rp_projected"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/space_grotesk_bold"
+                    android:textColor="@color/destructive"
+                    android:textSize="20sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="24dp"
+            android:background="@color/border" />
+
+        <!-- 2. Spread the pain -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/recovery_option_heading"
+            android:fontFamily="@font/inter_medium"
+            android:textColor="@color/foreground"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/rp_option_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/muted_foreground"
+            android:fontFamily="@font/inter_regular"
+            android:textSize="14sp"
+            android:lineSpacingExtra="2dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:baselineAligned="false">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/recovery_option_before"
+                    android:textAppearance="@style/TextAppearance.GM.Label" />
+                <TextView
+                    android:id="@+id/rp_before"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/space_grotesk_bold"
+                    android:textColor="@color/muted_foreground"
+                    android:textSize="20sp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="→"
+                android:textColor="@color/muted_foreground"
+                android:textSize="22sp"
+                android:paddingHorizontal="12dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/recovery_option_after"
+                    android:textAppearance="@style/TextAppearance.GM.Label" />
+                <TextView
+                    android:id="@+id/rp_after"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/space_grotesk_bold"
+                    android:textColor="@color/primary"
+                    android:textSize="24sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="24dp"
+            android:background="@color/border" />
+
+        <!-- 3. Commitment -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/recovery_commit_heading"
+            android:fontFamily="@font/inter_medium"
+            android:textColor="@color/foreground"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/recovery_commit_body"
+            android:textColor="@color/muted_foreground"
+            android:fontFamily="@font/inter_regular"
+            android:textSize="14sp"
+            android:lineSpacingExtra="2dp" />
+
+        <Button
+            android:id="@+id/rp_lock_in"
+            style="@style/Widget.GM.Button.Hero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/recovery_lock_it_in" />
+
+        <Button
+            android:id="@+id/rp_cancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/recovery_cancel"
+            android:textColor="@color/destructive"
+            android:background="@android:color/transparent"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

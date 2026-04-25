@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name"> LastTill</string>
+    <string name="app_tagline">Spend smart</string>
+
+    <!-- Paycheck setup -->
+    <string name="setup_title">Start your cycle</string>
+    <string name="setup_subtitle">Tell us your paycheck and next payday. We\'ll keep the count.</string>
+    <string name="label_amount">Paycheck amount</string>
+    <string name="label_next_payday">Next payday</string>
+    <string name="cta_start_tracking">Start tracking</string>
+    <string name="cta_update_cycle">Update cycle</string>
+    <string name="setup_footer">All data stays on your device. No account needed.</string>
+    <string name="hint_amount">0.00</string>
+    <string name="hint_pick_date">Select a date</string>
+
+    <!-- Home -->
+    <string name="label_remaining">Remaining</string>
+    <string name="label_of_total">of %1$s</string>
+    <string name="label_spent">Spent %1$s</string>
+    <string name="label_pct_left">%1$d%% left</string>
+    <string name="label_days_left">Days left</string>
+    <string name="label_daily_budget">Daily budget</string>
+    <string name="label_pays_on">Pays %1$s</string>
+    <string name="label_recent">Recent</string>
+    <string name="label_count_cycle">%1$d this cycle</string>
+    <string name="cta_add_expense">Add expense</string>
+    <string name="desc_past_receipts">Past receipts</string>
+    <string name="desc_edit_paycheck">Edit paycheck</string>
+    <string name="desc_back">Back</string>
+
+    <!-- Empty states -->
+    <string name="empty_expenses_title">No expenses yet this cycle.</string>
+    <string name="empty_expenses_sub">Tap the + button to log one.</string>
+    <string name="empty_receipts_title">No receipts saved yet.</string>
+    <string name="empty_receipts_sub">Attach one when logging an expense.</string>
+
+    <!-- Status messages -->
+    <string name="status_over">Over budget — careful!</string>
+    <string name="status_payday">Payday is here!</string>
+    <string name="status_great">You\'re crushing it.</string>
+    <string name="status_ok">You\'re on track.</string>
+    <string name="status_warning">Spending too fast — slow down.</string>
+
+    <!-- Add expense -->
+    <string name="sheet_new_expense">New expense</string>
+    <string name="label_category">Category</string>
+    <string name="label_note_optional">Note (optional)</string>
+    <string name="hint_note">What was it for?</string>
+    <string name="label_receipt_optional">Receipt (optional)</string>
+    <string name="cta_take_photo">Take photo</string>
+    <string name="cta_from_library">From library</string>
+    <string name="cta_log_expense">Log expense</string>
+    <string name="category_bills">Bill</string>
+    <string name="category_food">Food</string>
+    <string name="category_gas">Gas</string>
+    <string name="category_grocery">Grocery</string>
+    <string name="category_health">Health</string>
+<!--    <string name="category_transport">Transit</string>-->
+    <string name="category_other">Other</string>
+    <string name="toast_logged">Logged %1$s to %2$s</string>
+    <string name="toast_receipt_too_large">Receipt too large (max 5MB)</string>
+    <string name="toast_camera_error">Couldn\'t access camera</string>
+    <string name="toast_camera_permission">Camera permission is required</string>
+
+    <!-- Expense detail -->
+    <string name="detail_title">Expense details</string>
+    <string name="label_date">Date</string>
+    <string name="label_time">Time</string>
+    <string name="label_note">Note</string>
+    <string name="label_receipt">Receipt</string>
+    <string name="empty_receipt_line">No receipt attached</string>
+    <string name="cta_delete">Delete expense</string>
+
+    <!-- Receipts screen -->
+    <string name="receipts_title">Past receipts</string>
+    <string name="label_saved_count">%1$d saved</string>
+
+    <!-- Bills -->
+    <string name="bills_title">Bills</string>
+    <string name="desc_bills">Bills &amp; subscriptions</string>
+    <string name="label_reserved_for_bills">Reserved for bills</string>
+    <string name="label_reserved_bills_hero">%1$s reserved for bills</string>
+    <string name="label_available">Available</string>
+    <string name="label_bills_count">%1$d bill(s)</string>
+    <string name="label_bills_total">%1$s / cycle</string>
+    <string name="label_due_today">Due today</string>
+    <string name="label_due_tomorrow">Due tomorrow</string>
+    <string name="label_due_in_days">Due in %1$d days</string>
+    <string name="label_past_due">Past due</string>
+    <string name="label_paid">Paid</string>
+    <string name="label_day_of_month">Day %1$d of the month</string>
+    <string name="empty_bills_title">No bills tracked yet.</string>
+    <string name="empty_bills_sub">Add rent, subscriptions, or anything that hits every month.</string>
+    <string name="cta_add_bill">Add bill</string>
+    <string name="cta_save_bill">Save bill</string>
+    <string name="cta_delete_bill">Delete bill</string>
+    <string name="cta_mark_paid">Mark paid</string>
+    <string name="cta_mark_unpaid">Unmark paid</string>
+    <string name="sheet_new_bill">New bill</string>
+    <string name="sheet_edit_bill">Edit bill</string>
+    <string name="label_bill_name">Name</string>
+    <string name="hint_bill_name">Rent, Netflix, Gym…</string>
+    <string name="label_due_day">Due day of month</string>
+    <string name="hint_due_day">1–31</string>
+    <string name="label_bills_reset">Reset bills on</string>
+    <string name="label_bills_reset_payday">Next payday</string>
+    <string name="label_bills_reset_month">Month rollover</string>
+    <string name="toast_bill_saved">Saved %1$s</string>
+    <string name="toast_bill_paid">Marked %1$s paid</string>
+
+    <!-- Invoice picker -->
+    <string name="invoice_picker_title">Invoice album</string>
+    <string name="label_invoice_count">%1$d in album</string>
+    <string name="empty_no_album_title">No \"Invoice\" album found</string>
+    <string name="empty_no_album_sub">Create an album called Invoice on your device and move receipts into it.</string>
+    <string name="empty_no_perm_title">Storage permission needed</string>
+    <string name="empty_no_perm_sub">Grant media access to browse your Invoice album.</string>
+    <string name="cta_grant_permission">Grant access</string>
+
+    <!-- Safe to spend -->
+    <string name="hero_safe_today">Safe to spend today</string>
+    <string name="hero_subtitle_remaining">%1$s left · %2$d days</string>
+    <string name="hero_subtitle_payday">🎊 Payday today</string>
+    <string name="hero_status_great">On pace.</string>
+    <string name="hero_status_ok">Watch it today.</string>
+    <string name="hero_status_low">Careful — thin ice.</string>
+    <string name="hero_status_critical">You\'re running over.</string>
+    <string name="hero_cta_recover">Get back on track</string>
+    <string name="hero_tooltip_title">This is your daily number</string>
+    <string name="hero_tooltip_body">What\'s safe to spend today without going over before payday. Tap any number to see the math.</string>
+    <string name="hero_tooltip_got_it">Got it</string>
+
+    <!-- Breakdown sheet -->
+    <string name="breakdown_title">How this is calculated</string>
+    <string name="breakdown_paycheck">Paycheck</string>
+    <string name="breakdown_reserved">Reserved for bills</string>
+    <string name="breakdown_spent">Spent this cycle</string>
+    <string name="breakdown_available">Available</string>
+    <string name="breakdown_divide">÷ %1$d days left</string>
+    <string name="breakdown_result">Safe to spend today</string>
+    <string name="breakdown_footer">Updates daily. Unspent days roll forward into tomorrow.</string>
+
+    <!-- Recovery plan -->
+    <string name="recovery_title">Recovery Plan</string>
+    <string name="recovery_mirror_heading">🪞 The honest mirror</string>
+    <string name="recovery_mirror_body">You\'re %1$s over your daily pace. At this rate, you\'ll run out %2$d days before payday (%3$s).</string>
+    <string name="recovery_mirror_body_safe">You\'re %1$s over your daily pace. Staying the course puts you %2$s short by payday (%3$s).</string>
+    <string name="recovery_overspent">Overspent by</string>
+    <string name="recovery_projected">Shortfall at payday</string>
+    <string name="recovery_option_heading">🧮 Spread the pain</string>
+    <string name="recovery_option_body">Recalculate your daily budget across the remaining %1$d days. Lower number, no skip days.</string>
+    <string name="recovery_option_before">Before</string>
+    <string name="recovery_option_after">After</string>
+    <string name="recovery_commit_heading">💪 Commitment</string>
+    <string name="recovery_commit_body">Lock it in. Your home screen will show the new daily number until payday.</string>
+    <string name="recovery_lock_it_in">Lock it in</string>
+    <string name="recovery_toast_locked">Plan active. You\'ve got this.</string>
+    <string name="recovery_badge">🎯 Recovery plan · %1$s/day</string>
+    <string name="recovery_cancel">Cancel plan</string>
+    <string name="recovery_toast_canceled">Plan cleared</string>
+    <string name="recovery_per_day">%1$s / day</string>
+</resources>

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+    android:background="@drawable/bg_sheet">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <View
+            android:layout_width="44dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@color/border_strong" />
+
+        <TextView
+            android:id="@+id/sheet_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"
+            android:text="@string/sheet_new_bill"
+            android:fontFamily="@font/space_grotesk_bold"
+            android:textColor="@color/foreground"
+            android:textSize="24sp"
+            android:letterSpacing="-0.02" />
+
+        <!-- Name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_bill_name"
+            android:textAppearance="@style/TextAppearance.GM.Label" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.GM.Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/bill_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="52dp"
+                android:hint="@string/hint_bill_name"
+                android:maxLength="40"
+                android:inputType="textCapWords"
+                android:textColor="@color/foreground" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Amount -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_amount"
+            android:textAppearance="@style/TextAppearance.GM.Label" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.GM.Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            app:prefixText="$"
+            app:prefixTextColor="@color/muted_foreground">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/bill_amount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="68dp"
+                android:fontFamily="@font/space_grotesk_bold"
+                android:inputType="numberDecimal"
+                android:hint="@string/hint_amount"
+                android:textColor="@color/foreground"
+                android:textSize="32sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Due day -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/label_due_day"
+            android:textAppearance="@style/TextAppearance.GM.Label" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.GM.Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/bill_due_day"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="52dp"
+                android:hint="@string/hint_due_day"
+                android:inputType="number"
+                android:maxLength="2"
+                android:textColor="@color/foreground" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Category -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/label_category"
+            android:textAppearance="@style/TextAppearance.GM.Label" />
+
+        <GridLayout
+            android:id="@+id/category_grid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4" />
+
+        <Button
+            android:id="@+id/btn_submit"
+            style="@style/Widget.GM.Button.Hero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/cta_save_bill" />
+
+        <Button
+            android:id="@+id/btn_delete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@android:color/transparent"
+            android:textColor="@color/destructive"
+            android:text="@string/cta_delete_bill"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tooltip_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/space_grotesk_bold"
+        android:textColor="@color/foreground"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/tooltip_body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/inter_regular"
+        android:textColor="@color/muted_foreground"
+        android:textSize="14sp"
+        android:lineSpacingExtra="2dp" />
+
+    <Button
+        android:id="@+id/tooltip_got_it"
+        style="@style/Widget.GM.Button.Hero"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="@string/hero_tooltip_got_it" />
+</LinearLayout>
